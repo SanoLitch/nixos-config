@@ -18,6 +18,7 @@
     ./vinegar
     ./rtk
     ./mempalace
+    ./godot
   ];
 
   host = {
@@ -39,6 +40,7 @@
       mempalace.enable = lib.mkDefault true;
       sunshine.enable = lib.mkDefault false;
       vinegar.enable = lib.mkDefault false;
+      godot.enable = lib.mkDefault false;
     };
   };
 }

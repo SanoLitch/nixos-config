@@ -3,8 +3,8 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs-agy.url = "github:nixos/nixpkgs/0bb2eedc20e4739f29e8045034f2828ad7054f8f";
-    nixpkgs-kernel.url = "github:nixos/nixpkgs/d5cc6833999746cffdfe0598f7bc801a57b887a9";
+    nixpkgs-t2.url = "github:nixos/nixpkgs/78cc855faf4382e44b781c23bf9f456b924ef0e2";
+    nixpkgs-agy.url = "github:nixos/nixpkgs/e713fda5ec9fad59317d86214b1ee646a11896ea";
 
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
@@ -12,6 +12,7 @@
     };
 
     nixos-hardware.url = "github:nixos/nixos-hardware/master";
+    nixos-hardware-t2.url = "github:nixos/nixos-hardware/ea392e95934155edf72f1caece1d6ba4d05cbcbb";
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -20,6 +21,7 @@
 
     nixvim = {
       url = "github:nix-community/nixvim";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     zen-browser = {
@@ -36,11 +38,6 @@
       url = "github:nix-community/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    # superfile = {
-    #   url = "github:yorukot/superfile";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
   };
   nixConfig = {
     extra-substituters = [

@@ -87,6 +87,7 @@
         outputName = "HDMI-A-1";
       };
       vinegar.enable = true;
+      godot.enable = true;
     };
     desktop.niri = {
       enable = true;

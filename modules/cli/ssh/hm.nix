@@ -10,15 +10,20 @@
 
   programs.ssh = {
     enable = true;
-    extraConfig = ''
-      Host *
-        ControlMaster auto
-        ControlPath ~/.ssh/sockets/%r@%h-%p
-        ControlPersist 10m
+    enableDefaultConfig = false;
 
-      Match host "${secrets.git.personal.ssh_host}"
-          ProxyCommand ${pkgs.cloudflared}/bin/cloudflared access ssh --hostname %h
-          StrictHostKeyChecking no
-    '';
+    settings = {
+      personal-git = {
+        header = ''Match host "${secrets.git.personal.ssh_host}"'';
+        ProxyCommand = "${pkgs.cloudflared}/bin/cloudflared access ssh --hostname %h";
+        StrictHostKeyChecking = "no";
+      };
+
+      "*" = {
+        ControlMaster = "auto";
+        ControlPath = "~/.ssh/sockets/%r@%h-%p";
+        ControlPersist = "10m";
+      };
+    };
   };
 }
