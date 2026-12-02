@@ -19,6 +19,7 @@
     ./rtk
     ./mempalace
     ./godot
+    ./blender
   ];
 
   host = {
@@ -41,6 +42,7 @@
       sunshine.enable = lib.mkDefault false;
       vinegar.enable = lib.mkDefault false;
       godot.enable = lib.mkDefault false;
+      blender.enable = lib.mkDefault false;
     };
   };
 }

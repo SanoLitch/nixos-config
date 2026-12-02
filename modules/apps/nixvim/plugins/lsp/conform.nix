@@ -11,6 +11,9 @@
         lspFallback = true;
         timeoutMs = 500;
       };
+      default_format_opts = {
+        lsp_format = "fallback";
+      };
       formatters = {
         prettierd = {
           condition.__raw = ''
@@ -174,6 +177,10 @@
         };
         lua = [ "stylua" ];
         luau = [ "stylua" ];
+        cs = {
+          __unkeyed-1 = "dprint";
+          stop_after_first = true;
+        };
       };
     };
 

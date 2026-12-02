@@ -1,5 +1,6 @@
 {
   imports = [
+    ./csharp.nix
     ./json.nix
     ./linters.nix
     ./lua.nix

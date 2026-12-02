@@ -88,6 +88,7 @@
       };
       vinegar.enable = true;
       godot.enable = true;
+      blender.enable = true;
     };
     desktop.niri = {
       enable = true;

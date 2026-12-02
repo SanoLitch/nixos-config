@@ -6,6 +6,7 @@
       jest.enable = true;
       vitest.enable = true;
       playwright.enable = true;
+      dotnet.enable = true;
     };
     settings = {
       output = {
