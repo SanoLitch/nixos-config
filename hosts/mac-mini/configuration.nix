@@ -104,6 +104,7 @@
       misc.enable = false;
       rtk.enable = false;
       mempalace.enable = false;
+      obsidian.enable = false;
     };
     terminal = {
       fastfetch.enable = false;

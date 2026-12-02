@@ -20,6 +20,7 @@
     ./mempalace
     ./godot
     ./blender
+    ./obsidian
   ];
 
   host = {
@@ -39,6 +40,7 @@
       misc.enable = lib.mkDefault true;
       rtk.enable = lib.mkDefault true;
       mempalace.enable = lib.mkDefault true;
+      obsidian.enable = lib.mkDefault true;
       sunshine.enable = lib.mkDefault false;
       vinegar.enable = lib.mkDefault false;
       godot.enable = lib.mkDefault false;

@@ -18,6 +18,7 @@
         "antigravity-cli"
         "claude-code"
         "vault"
+        "obsidian"
       ];
     permittedInsecurePackages = [
       "pnpm-9.15.9"

@@ -4,7 +4,8 @@
     ./dap.nix
     # ./ghost.nix
     ./i18n.nix
-    ./langmapper.nix
+    # ./langmapper.nix
+    ./xkbswitch.nix
     ./lz-n.nix
     ./treesitter.nix
     ./undo.nix

@@ -20,13 +20,6 @@
         taplo.enable = true;
         dprint.enable = true;
       };
-      onAttach = ''
-        vim.keymap.del('n', 'grt')
-        vim.keymap.del('n', 'gri')
-        vim.keymap.del('n', 'grr')
-        vim.keymap.del('n', 'gra')
-        vim.keymap.del('n', 'grn')
-      '';
       keymaps = {
         lspBuf = {
           # gd = {
@@ -84,4 +77,10 @@
       };
     };
   };
+
+  extraConfigLua = ''
+    for _, lhs in ipairs({ "grt", "gri", "grr", "gra", "grn" }) do
+      pcall(vim.keymap.del, "n", lhs)
+    end
+  '';
 }
