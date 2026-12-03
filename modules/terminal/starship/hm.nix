@@ -5,8 +5,8 @@
     settings = {
       add_newline = false;
       character = {
-        success_symbol = "[λ](bold green)";
-        error_symbol = "[λ](bold red)";
+        success_symbol = "[❯](bold green)";
+        error_symbol = "[❯](bold red)";
       };
       format = builtins.concatStringsSep "" [
         "$username"
@@ -84,11 +84,11 @@
         # "$openstack"
         # "$azure"
         # "$nats"
-        # "$direnv"
+        "$direnv"
         # "$env_var"
         # "$crystal"
         # "$custom"
-        # "$sudo"
+        "$sudo"
         "$cmd_duration"
         # "$line_break"
         "$jobs"
@@ -101,21 +101,25 @@
         # "$shell"
         "$character"
       ];
+      direnv.disabled = false;
       git_branch.symbol = "🌱 ";
       git_commit.tag_disabled = false;
+      git_metrics.disabled = false;
       git_status = {
         ahead = "⇡\${count}";
         behind = "⇣\${count}";
         diverged = "⇕⇡\${ahead_count}⇣\${behind_count}";
         staged = "+$count";
       };
-      kubernetes.disabled = false;
+      kubernetes.disabled = true;
       nix_shell = {
         format = "via [$symbol$state]($style) ";
         impure_msg = "ι";
         pure_msg = "﻿ρ";
         symbol = "❄️";
       };
+      status.disabled = false;
+      sudo.disabled = false;
       time.disabled = false;
     };
   };

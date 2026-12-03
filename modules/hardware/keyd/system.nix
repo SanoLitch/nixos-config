@@ -68,7 +68,7 @@ in
         ];
       };
       sunshine = {
-        ids = [ "beef:dead:fe1a1126" ];
+        ids = [ "1209:0002" "beef:dead:fe1a1126" ];
         settings = lib.mkMerge [
           {
             main = {
