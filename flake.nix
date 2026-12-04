@@ -68,6 +68,8 @@
             sync = builtins.fromJSON (builtins.readFile "${local_config}/common/sync.json");
             mcp = builtins.fromJSON (builtins.readFile "${local_config}/common/mcp.json");
             mempalace = builtins.fromJSON (builtins.readFile "${local_config}/common/mempalace.json");
+            tg = builtins.fromJSON (builtins.readFile "${local_config}/common/tg.json");
+            vps = builtins.fromJSON (builtins.readFile "${local_config}/common/vps.json");
             cloudflared = builtins.fromJSON (builtins.readFile "${local_config}/mac-mini/cloudflared.json");
             forgejo = builtins.fromJSON (builtins.readFile "${local_config}/mac-mini/forgejo.json");
           };
