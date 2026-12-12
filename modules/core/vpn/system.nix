@@ -49,6 +49,7 @@ in
     text = vpnProfile;
     mode = "0600";
   };
+  services.gnome.glib-networking.enable = true;
   networking = {
     networkmanager = {
       enable = true;

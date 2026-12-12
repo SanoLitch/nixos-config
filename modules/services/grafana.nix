@@ -15,6 +15,10 @@ in
       };
       security.secret_key = "$__file{${secretKey}}";
       analytics.reporting_enabled = false;
+      "auth.anonymous" = {
+        enabled = true;
+        org_role = "Viewer";
+      };
     };
 
     provision = {

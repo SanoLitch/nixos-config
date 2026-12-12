@@ -155,9 +155,21 @@
           __unkeyed-3 = "eslint_d";
           stop_after_first = true;
         };
-        nix = [ "nixfmt" ];
-        rust = [ "rustfmt" ];
-        toml = [ "taplo" ];
+        nix = {
+          __unkeyed-1 = "dprint";
+          __unkeyed-2 = "nixfmt";
+          stop_after_first = true;
+        };
+        rust = {
+          __unkeyed-1 = "dprint";
+          __unkeyed-2 = "rustfmt";
+          stop_after_first = true;
+        };
+        toml = {
+          __unkeyed-1 = "dprint";
+          __unkeyed-2 = "taplo";
+          stop_after_first = true;
+        };
         markdown = {
           __unkeyed-1 = "dprint";
           __unkeyed-2 = "prettierd";

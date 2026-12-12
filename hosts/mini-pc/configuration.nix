@@ -90,6 +90,7 @@
       vinegar.enable = true;
       godot.enable = true;
       blender.enable = true;
+      otp.enable = true;
     };
     desktop.niri = {
       enable = true;

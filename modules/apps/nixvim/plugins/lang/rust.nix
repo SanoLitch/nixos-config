@@ -10,6 +10,7 @@ in
       enable = true;
       settings = {
         dap = {
+          autoload_configurations = false;
           adapter = {
             __raw = "require('rustaceanvim.config').get_codelldb_adapter('${codelldb_path}', '${liblldb_path}')";
           };

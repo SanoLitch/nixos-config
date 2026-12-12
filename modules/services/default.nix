@@ -13,5 +13,6 @@
     ./alertmanager.nix
     ./grafana.nix
     ./blackbox.nix
+    ./otp
   ];
 }

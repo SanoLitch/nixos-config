@@ -12,11 +12,13 @@
     dust
     eza
     fzf
+    ast-grep
     glow
     rainfrog
     unar
     jq
     yq-go
+    python3
     vault
     kubectl
     kubernetes-helm

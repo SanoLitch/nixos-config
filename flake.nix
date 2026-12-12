@@ -72,6 +72,7 @@
             vps = builtins.fromJSON (builtins.readFile "${local_config}/common/vps.json");
             cloudflared = builtins.fromJSON (builtins.readFile "${local_config}/mac-mini/cloudflared.json");
             forgejo = builtins.fromJSON (builtins.readFile "${local_config}/mac-mini/forgejo.json");
+            ntfy = builtins.fromJSON (builtins.readFile "${local_config}/mac-mini/ntfy.json");
           };
         in
         inputs.nixpkgs.lib.nixosSystem {
