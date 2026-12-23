@@ -3,6 +3,7 @@
   imports = [
     ./antigravity
     ./claude
+    ./opencode
     ./keepassxc
     ./mpv
     ./syncthing
@@ -22,12 +23,15 @@
     ./blender
     ./obsidian
     ./otp
+    ./krita
+    ./loop
   ];
 
   host = {
     apps = {
       antigravity.enable = lib.mkDefault true;
       claude.enable = lib.mkDefault true;
+      opencode.enable = lib.mkDefault true;
       keepassxc.enable = lib.mkDefault true;
       mpv.enable = lib.mkDefault true;
       syncthing.enable = lib.mkDefault true;
@@ -35,6 +39,8 @@
       helium.enable = lib.mkDefault true;
       steam.enable = lib.mkDefault true;
       easyeffects.enable = lib.mkDefault true;
+      krita.enable = lib.mkDefault true;
+      loop.enable = lib.mkDefault true;
       nixvim.enable = lib.mkDefault true;
       clash-verge.enable = lib.mkDefault true;
       zoom.enable = lib.mkDefault true;

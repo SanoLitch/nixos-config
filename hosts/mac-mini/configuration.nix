@@ -30,13 +30,6 @@
     inputs.nixos-hardware.nixosModules.apple-t2
   ];
 
-  boot.kernelPackages =
-    let
-      kernelPkgs = inputs.nixpkgs-t2.legacyPackages.${pkgs.stdenv.hostPlatform.system};
-      t2Kernel = kernelPkgs.callPackage "${inputs.nixos-hardware-t2}/apple/t2/pkgs/linux-t2" { };
-    in
-    lib.mkForce (kernelPkgs.linuxPackagesFor t2Kernel);
-
   boot.initrd.kernelModules = lib.mkForce [
     "btrfs"
     "dm_mod"
@@ -105,6 +98,8 @@
       rtk.enable = false;
       mempalace.enable = false;
       obsidian.enable = false;
+      krita.enable = false;
+      loop.enable = false;
     };
     terminal = {
       fastfetch.enable = false;

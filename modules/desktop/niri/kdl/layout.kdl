@@ -1,4 +1,4 @@
-screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+screenshot-path "~/pictures/screenshots/%Y-%m-%d %H-%M-%S.png"
 prefer-no-csd
 
 overview {

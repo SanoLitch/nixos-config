@@ -12,7 +12,7 @@
         {
           name = "default";
           path = lib.nixvim.mkRaw ''
-            "~/Documents/Obsidian/default";
+            "~/documents/obsidian/default";
           '';
         }
       ];

@@ -110,6 +110,7 @@
     };
     hardware = {
       k380.enable = true;
+      split-keyboard.enable = true;
       power.enable = false;
     };
   };

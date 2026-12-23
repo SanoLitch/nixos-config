@@ -3,7 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs-t2.url = "github:nixos/nixpkgs/78cc855faf4382e44b781c23bf9f456b924ef0e2";
     nixpkgs-agy.url = "github:nixos/nixpkgs/e713fda5ec9fad59317d86214b1ee646a11896ea";
 
     noctalia = {
@@ -12,7 +11,6 @@
     };
 
     nixos-hardware.url = "github:nixos/nixos-hardware/master";
-    nixos-hardware-t2.url = "github:nixos/nixos-hardware/ea392e95934155edf72f1caece1d6ba4d05cbcbb";
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -37,6 +35,11 @@
     stylix = {
       url = "github:nix-community/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    lampa-plugins = {
+      url = "git+ssh://git@github.com/SanoLitch/lampa-plugins.git";
+      flake = false;
     };
   };
   nixConfig = {

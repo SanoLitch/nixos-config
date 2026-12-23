@@ -7,7 +7,6 @@
   ];
 
   home.packages = with pkgs; [
-    btop
     procs
     dust
     eza
@@ -31,6 +30,8 @@
     bat = {
       enable = true;
     };
+
+    bottom.enable = true;
 
     posting = {
       enable = true;
