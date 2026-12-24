@@ -18,7 +18,6 @@
     ./helium
     ./vinegar
     ./rtk
-    ./mempalace
     ./godot
     ./blender
     ./obsidian
@@ -46,7 +45,6 @@
       zoom.enable = lib.mkDefault true;
       misc.enable = lib.mkDefault true;
       rtk.enable = lib.mkDefault true;
-      mempalace.enable = lib.mkDefault false;
       obsidian.enable = lib.mkDefault true;
       sunshine.enable = lib.mkDefault false;
       vinegar.enable = lib.mkDefault false;

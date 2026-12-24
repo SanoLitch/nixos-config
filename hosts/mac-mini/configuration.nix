@@ -96,7 +96,6 @@
       zoom.enable = false;
       misc.enable = false;
       rtk.enable = false;
-      mempalace.enable = false;
       obsidian.enable = false;
       krita.enable = false;
       loop.enable = false;
